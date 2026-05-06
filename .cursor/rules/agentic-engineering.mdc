@@ -1,0 +1,6 @@
+---
+description: Karpathy-style workflow; full policy lives in AGENTS.md
+alwaysApply: true
+---
+
+Follow `AGENTS.md` (Operating Mode, Karpathy Loop, Required Workflow) and `docs/guardrails.md` for all safety and process rules. Do not duplicate long policy here.

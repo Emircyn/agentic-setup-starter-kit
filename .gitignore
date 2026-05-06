@@ -1,0 +1,22 @@
+# Local AI overrides (never commit)
+AGENTS.override.md
+CLAUDE.local.md
+
+# Aider local config if it contains API keys or machine paths
+.aider.conf.yml
+
+# Optional Codex home inside repo (if used)
+.codex/
+
+# Windsurf local (if present)
+.windsurf/local/
+
+# OS / editor
+.DS_Store
+*.swp
+*~
+
+# Env files with secrets
+.env
+.env.local
+.env.*.local

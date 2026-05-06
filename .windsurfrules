@@ -1,0 +1,7 @@
+# Windsurf / Cascade
+
+Canonical AI instructions for this repository live in AGENTS.md at the repo root.
+
+Before coding: read AGENTS.md, docs/product-brief.md, docs/architecture.md, docs/guardrails.md, docs/verification.md.
+
+Do not add application code until the product brief and stack are documented under docs/.
